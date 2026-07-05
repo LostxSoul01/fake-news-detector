@@ -11,6 +11,7 @@ This project uses TF-IDF vectorization and Logistic Regression to detect fake ne
 - **Source:** [Fake and Real News Dataset](https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset) (Kaggle, ISOT)
 - **Size:** 44,898 articles (23,481 fake / 21,417 real)
 - **License:** CC BY-NC-SA 4.0 (non-commercial use)
+- **Note:** Due to file size limits, the dataset CSVs are not included in this repo. Download them from the [Kaggle link above](https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset) and place `Fake.csv` and `True.csv` in a `data/` folder before running `prepare.py`.
 
 ## Approach
 
