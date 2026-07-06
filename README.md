@@ -45,6 +45,9 @@ Run locally:
 pip install -r requirements.txt
 streamlit run app.py
 
+## Live demo
+https://jawad-fake-news-detector.streamlit.app/
+
 ## Tech Stack
 
 - Python
